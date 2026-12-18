@@ -1,0 +1,6 @@
+{
+  "name": "ScreenCast Studio",
+  "description": "Mobile-friendly dark screen recorder with microphone capture, 12 real-time Web Audio voice effects, floating recording timer, and instant video download and preview.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
